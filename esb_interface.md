@@ -39,7 +39,7 @@ eg:[ {
 
 
 
-02 获取职位详情接口: 
+## 02 获取职位详情接口: 
 URL:http://140.207.168.154:9588/xiaoer/getJobDetailInfoById
 参数:jobId(由joblist提供)
 

@@ -40,9 +40,9 @@ eg:[ {
 
 
 ## 02 获取职位详情接口: 
-URL:http://140.207.168.154:9588/xiaoer/getJobDetailInfoById
-参数:jobId(由joblist提供)
-字段说明：(introduction:企业介绍, requiree:职位要求,bpic:职位大图片地址; 其他字段参见01接口)
+* URL:http://140.207.168.154:9588/xiaoer/getJobDetailInfoById
+* 参数:jobId(由joblist提供)
+* 字段说明：(introduction:企业介绍, requiree:职位要求,bpic:职位大图片地址; 其他字段参见01接口)
 JSON
 {
   "id" : 6,

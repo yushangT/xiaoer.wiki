@@ -69,6 +69,6 @@ eg:[ {
 }
 
 
-03 职位申请接口
-URL:http://140.207.168.154:9588/xiaoer/resumeDelivery?jobId=1&candidateId=1
-参数:jobId投递职位ID,candidateId应聘者ID(登陆后带入,如果未登陆提示登陆后才能申请)
+## 03 职位申请接口
+* URL:http://140.207.168.154:9588/xiaoer/resumeDelivery?jobId=1&candidateId=1
+* 参数:jobId投递职位ID,candidateId应聘者ID(登陆后带入)

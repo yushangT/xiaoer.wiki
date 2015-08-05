@@ -10,9 +10,9 @@ http://140.207.168.154:9588/xiaoer/getJobListFromType
 type=00010001热门,00010002推荐(默认不填是推荐=00010002)
 
 * desc
- name:职位名称;
- salary:薪水;
-  weal:福利;
+1. name:职位名称;
+1. salary:薪水;
+1.  weal:福利;
 1.  cnameAddr:公司名+地址;
 1.  distance:距离;
 1.  positionLevel:职位紧急程度 (一般,加急,火急);

@@ -3,21 +3,23 @@
 
 ### 01 获取职位列表接口
 
-URL:http://140.207.168.154:9588/xiaoer/getJobListFromType                   
-Parameters:type=00010001热门,00010002推荐(默认不填是推荐=00010002)
+* URL:
+http://140.207.168.154:9588/xiaoer/getJobListFromType                   
 
-字段说明
+* Parameters:
+type=00010001热门,00010002推荐(默认不填是推荐=00010002)
+
+* 字段说明
 ---------------------------------------------------
-name:职位名称;
-salary:薪水;
-weal:福利;
-cnameAddr:公司名+地址;
-distance:距离;
-positionLevel:职位紧急程度 (一般,加急,火急);
-sPic:职位介绍缩率图;
+1. name:职位名称;
+1. salary:薪水;
+1. weal:福利;
+1. cnameAddr:公司名+地址;
+1. distance:距离;
+1. positionLevel:职位紧急程度 (一般,加急,火急);
+1. sPic:职位介绍缩率图;
 
-
-json 数据
+* Json实例
 ----------------------------------------
 eg:[ {
   "id" : 1,

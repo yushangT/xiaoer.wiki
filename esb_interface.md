@@ -1,7 +1,8 @@
-Welcome to the xiaoer wiki!
+# xiaoer esb document
 
-# xiaoer
-**# 01 获取职位列表接口 **
+
+### 01 获取职位列表接口
+
 URL:http://140.207.168.154:9588/xiaoer/getJobListFromType                   
 Parameters:type=00010001热门,00010002推荐(默认不填是推荐=00010002)
 

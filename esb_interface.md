@@ -72,3 +72,7 @@ eg:[ {
 ## 03 职位申请接口
 * URL:http://140.207.168.154:9588/xiaoer/resumeDelivery?jobId=1&candidateId=1
 * 参数:jobId投递职位ID,candidateId应聘者ID(登陆后带入)
+
+## 03 发送短信接口
+* URL:http://140.207.168.154:9588/xiaoer/sendSMSByType?receiver=13
+* 参数:

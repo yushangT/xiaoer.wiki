@@ -107,7 +107,7 @@ json:{
   } ]
 }
 
-## 05 获取合同详情列表接口
+## 06 获取合同详情列表接口
 * URL:http://140.207.168.154:9588/xiaoer/getContractDetialByCid
 * 参数:customerId 客户ID ; contractId = 合同ID
 * 参数说明:
